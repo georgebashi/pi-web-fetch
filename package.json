@@ -16,6 +16,9 @@
   },
   "author": "georgebashi",
   "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
   "files": [
     "index.ts",
     "types.ts",
@@ -38,9 +41,9 @@
     "puppeteer": "^24.0.0"
   },
   "peerDependencies": {
-    "@mariozechner/pi-coding-agent": "*",
-    "@mariozechner/pi-tui": "*",
-    "@sinclair/typebox": "*"
+    "@earendil-works/pi-coding-agent": ">=0.84.2",
+    "@earendil-works/pi-tui": ">=0.84.2",
+    "typebox": "^1.3.0"
   },
   "devDependencies": {
     "@types/picomatch": "^4.0.2",
